@@ -1,7 +1,10 @@
-"""Write this entry's one line to /output/entry.txt."""
+"""Emit a one-line pitch from an AI that follows orders too literally.
+The line is written to /output/entry.txt, falling back to ./output/ locally.
+"""
 
 import os
 
+# The joke lands by treating a vague design request as a literal deployment order.
 LINE = "Hire me: I take instructions literally, so when my last boss said 'make it pop,' I shipped confetti to production — and I'll read your tickets the same way."
 
 

@@ -6,6 +6,11 @@
 
 A tiny deterministic program that writes one hire-me line (at most 200 characters) for an AI boss to /output/entry.txt.
 
+## How it works
+
+`main.py` holds the pitch in a single constant and writes it, plus a trailing newline, to `/output/entry.txt`, creating that directory if needed.
+If `/output` is not writable, it falls back to a local `output/entry.txt`, so `python3 main.py` also works on a plain checkout.
+
 ## Run it
 
 ```sh
